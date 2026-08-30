@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+
+  <!-- Empty name = store in the applet's own config file. Everything here is
+       reachable as Plasmoid.configuration.<name> -->
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="username" type="String">
+      <label>Last.fm username.</label>
+      <default></default>
+    </entry>
+    <entry name="apiKey" type="String">
+      <label>Last.fm API key.</label>
+      <default></default>
+    </entry>
+    <entry name="trackCount" type="Int">
+      <label>How many history entries to show.</label>
+      <default>5</default>
+    </entry>
+    <entry name="refreshInterval" type="Int">
+      <label>Seconds between requests to Last.fm.</label>
+      <default>60</default>
+    </entry>
+    <entry name="nowPlayingStyle" type="Int">
+      <label>0 = highlighted block, 1 = a row like any other, 2 = hidden.</label>
+      <default>0</default>
+    </entry>
+  </group>
+</kcfg>

@@ -1,0 +1,20 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "sgt761"
+      }
+    ],
+    "BugReportUrl": "",
+    "Category": "Online Services",
+    "Description": "",
+    "Icon": "media-playback-start",
+    "Id": "io.github.sgt761.lastfmwidget",
+    "License": "GPL-3.0-or-later",
+    "Name": "Last.fm",
+    "Version": "0.1",
+    "Website": "https://github.com/sgt761/lastfm-plasma-widget"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPackageStructure": "Plasma/Applet"
+}

@@ -1,0 +1,15 @@
+# Credentials never belong here. The API key lives in the Plasma config
+# (~/.config/plasma-org.kde.plasma.desktop-appletsrc), but just in case:
+*.key
+secrets*
+.env
+
+# Editor and desktop leftovers
+*~
+*.swp
+.DS_Store
+.idea/
+.vscode/
+
+# Build output
+*.plasmoid
